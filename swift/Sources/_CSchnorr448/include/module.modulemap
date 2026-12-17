@@ -1,0 +1,5 @@
+module _CSchnorr448 [system] {
+    header "decaf448.h"
+    header "schnorr448.h"
+    export *
+}

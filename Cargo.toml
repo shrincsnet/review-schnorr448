@@ -1,0 +1,19 @@
+[workspace]
+members = [
+    "rust/schnorr448-ffi",
+    "rust/schnorr448",
+]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "Apache-2.0"
+authors = ["Dr Maxim Orlovsky <orlovsky@lnp-bp.org>"]
+repository = "https://github.com/BP-WG/schnorr448"
+keywords = ["musig", "schnorr", "decaf448", "curve448", "edwards448"]
+
+[workspace.lints.rust]
+missing_docs = "warn"
+unsafe_op_in_unsafe_fn = "deny"

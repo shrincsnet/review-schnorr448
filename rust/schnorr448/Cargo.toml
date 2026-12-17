@@ -1,0 +1,21 @@
+[package]
+name = "schnorr448"
+description = "Hedged deterministic SHA-256 Schnorr signatures, HMAC-SHA256 BIP-32 derivation, and MuSig2* (BIP-0327) multi-signatures over Decaf448 (RFC 9496)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+keywords.workspace = true
+categories = ["no-std", "no-std::no-alloc", "embedded", "cryptography"]
+
+[features]
+default = ["std"]
+std = []
+
+[dependencies]
+schnorr448-ffi = { path = "../schnorr448-ffi", version = "0.1.0" }
+
+[lints]
+workspace = true

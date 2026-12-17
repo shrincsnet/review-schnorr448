@@ -1,0 +1,14 @@
+{
+  "author": {
+    "name": "Dr Maxim Orlovsky",
+    "email": "orlovsky@lnp-bp.org"
+  },
+  "description": "Hedged deterministic SHA-256 Schnorr signatures, HMAC-SHA256 BIP-32 derivation, and MuSig2* (BIP-0327) multi-signatures over Decaf448 (RFC 9496).",
+  "licenseURL": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+  "originalPublicationTime": "2026-12-13T00:00:00Z",
+  "readmeURL": "https://github.com/BP-WG/schnorr448/blob/master/swift/README.md",
+  "repositoryURLs": [
+    "https://github.com/BP-WG/schnorr448",
+    "https://github.com/BP-WG/schnorr448.git"
+  ]
+}

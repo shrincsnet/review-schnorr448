@@ -1,0 +1,51 @@
+{
+  "name": "schnorr448",
+  "version": "0.1.0",
+  "description": "Hedged deterministic SHA-256 Schnorr signatures, HMAC-SHA256 BIP-32 derivation, and MuSig2* (BIP-0327) multi-signatures over Decaf448 (RFC 9496).",
+  "license": "Apache-2.0",
+  "author": "Dr Maxim Orlovsky <orlovsky@lnp-bp.org>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BP-WG/schnorr448.git",
+    "directory": "js"
+  },
+  "homepage": "https://github.com/BP-WG/schnorr448#readme",
+  "bugs": {
+    "url": "https://github.com/BP-WG/schnorr448/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "musig",
+    "musig2",
+    "schnorr",
+    "decaf448",
+    "curve448",
+    "edwards448",
+    "bip32",
+    "cryptography"
+  ],
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./schnorr448.wasm": "./wasm/schnorr448.wasm"
+  },
+  "files": [
+    "src/",
+    "wasm/schnorr448.wasm",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node scripts/build-wasm.js --out ./wasm/schnorr448.wasm",
+    "prepack": "node scripts/prepare-pack.js",
+    "postpack": "node scripts/prepare-pack.js --clean",
+    "test": "node --test test/*.test.js"
+  }
+}

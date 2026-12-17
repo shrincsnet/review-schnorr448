@@ -1,0 +1,3 @@
+[submodule "deps/decaf448.zig"]
+	path = deps/decaf448.zig
+	url = https://github.com/cyphernet-labs/decaf448.zig

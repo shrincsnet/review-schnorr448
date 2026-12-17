@@ -1,0 +1,19 @@
+[package]
+name = "schnorr448-ffi"
+description = "Raw Rust FFI bindings for libschnorr448 and libdecaf448."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+keywords.workspace = true
+categories = ["cryptography", "external-ffi-bindings", "no-std", "no-std::no-alloc", "embedded"]
+links = "schnorr448"
+include = ["build.rs", "src/**", "zig/**/*.zig", "zig/**/*.h"]
+
+[lib]
+name = "schnorr448_ffi"
+
+[lints]
+workspace = true
